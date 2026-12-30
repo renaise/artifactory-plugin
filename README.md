@@ -1,6 +1,6 @@
 # Artifactory
 
-Make posters and social posts in Artifactory from plain words. Get a link that opens as the poster, ready to edit and download.
+Make artifacts in Artifactory from plain words: social posts, posters, flyers and postcards. Get a link that opens as the artifact, ready to edit and download.
 
 Site: https://artifactory.codexfoundry.com
 
@@ -12,7 +12,7 @@ Site: https://artifactory.codexfoundry.com
 /reload-plugins
 ```
 
-Then ask for a poster: "Make a flyer for Low Light, March 14, Brooklyn."
+Then ask for one: "Make a flyer for Low Light, March 14, Brooklyn."
 
 ## Claude on the web and desktop
 
@@ -34,9 +34,9 @@ Add `https://artifactory.codexfoundry.com/mcp` as a streamable HTTP server. It n
 ## What it does
 
 - `find` looks up 24 designs, 30 sizes and 262 objects and backdrops.
-- `poster_link` turns settings into a link that opens as that poster.
+- `artifact_link` turns settings into a link that opens as that artifact.
 
-The server stores nothing and calls no model. The words on the poster are part of the link.
+The server stores nothing and calls no model. The words on the artifact are part of the link.
 
 ## License
 

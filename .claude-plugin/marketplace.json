@@ -9,7 +9,7 @@
     {
       "name": "artifactory",
       "source": "./plugins/artifactory",
-      "description": "Make posters and social posts in Artifactory from plain words. Get a link that opens as the poster, ready to edit and download."
+      "description": "Make artifacts in Artifactory from plain words: social posts, posters, flyers and postcards. Get a link that opens as the artifact, ready to edit and download."
     }
   ]
 }
