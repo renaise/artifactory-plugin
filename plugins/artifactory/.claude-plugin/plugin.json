@@ -1,0 +1,17 @@
+{
+  "name": "artifactory",
+  "version": "1.0.0",
+  "description": "Make posters and social posts in Artifactory from plain words. Get a link that opens as the poster, ready to edit and download.",
+  "author": {
+    "name": "Codex Foundry",
+    "url": "https://codexfoundry.com"
+  },
+  "homepage": "https://artifactory.codexfoundry.com",
+  "license": "MIT",
+  "keywords": [
+    "posters",
+    "social media",
+    "design",
+    "print"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "artifactory": {
+      "type": "http",
+      "url": "https://artifactory.codexfoundry.com/mcp"
+    }
+  }
+}

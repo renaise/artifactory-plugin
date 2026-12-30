@@ -1,0 +1,15 @@
+{
+  "name": "artifactory",
+  "description": "The Artifactory plugin, by Codex Foundry.",
+  "owner": {
+    "name": "Codex Foundry",
+    "url": "https://codexfoundry.com"
+  },
+  "plugins": [
+    {
+      "name": "artifactory",
+      "source": "./plugins/artifactory",
+      "description": "Make posters and social posts in Artifactory from plain words. Get a link that opens as the poster, ready to edit and download."
+    }
+  ]
+}
